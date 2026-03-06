@@ -1,9 +1,9 @@
 {
-  "name": "thscore-football-api-skill",
-  "description": "AI agent skill for integrating the THScore Football API – livescores, standings, odds, stats, and live animation",
-  "version": "1.0.0",
-  "author": {
-    "name": "THScore Integration Dev",
-    "url": "https://www.thscore.info"
-  }
+    "name": "thscore-football-api-skill",
+    "description": "AI agent skill for integrating the THScore Football API – livescores, standings, odds, stats, and live animation",
+    "version": "1.0.0",
+    "author": {
+        "name": "silkyland",
+        "url": "https://github.com/silkyland"
+    }
 }

@@ -11,7 +11,7 @@ An AI agent skill for integrating the [THScore Football API](https://www.thscore
 ## Installation
 
 ```bash
-npx skills add <your-github-username>/thscore-api-skill
+npx skills add silkyland/thscore-api-skill
 ```
 
 ## Usage
