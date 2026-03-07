@@ -4,6 +4,11 @@
             "name": "thscore-football-api",
             "description": "Comprehensive development guide for the THScore Football API. Covers authentication, rate limiting, all endpoint types (Livescores, League Profiles, Stats, Odds, Live Animation), TypeScript types, caching strategies, and resilience patterns.",
             "version": "1.0.0"
+        },
+        {
+            "name": "api-football-v3",
+            "description": "Comprehensive development guide for the API-Football v3 API (api-sports.io). Covers all 38 endpoints (Timezone, Countries, Leagues, Teams, Venues, Standings, Fixtures, Events, Lineups, Statistics, Players, Coaches, Injuries, Predictions, Transfers, Trophies, Sidelined, Odds), TypeScript types, caching, error handling, and security.",
+            "version": "1.0.0"
         }
     ]
 }
