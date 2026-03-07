@@ -1,6 +1,6 @@
 {
-    "name": "thscore-football-api-skill",
-    "description": "AI agent skill for integrating the THScore Football API – livescores, standings, odds, stats, and live animation",
+    "name": "football-api-skills",
+    "description": "AI agent skills for integrating football APIs (THScore, API-Football v3)",
     "version": "1.0.0",
     "author": {
         "name": "silkyland",
